@@ -4,6 +4,10 @@ Find companies in Codex and check each one against evidence on its own website. 
 
 [Watch the 30-second demo (MP4)](https://raw.githubusercontent.com/khasinski/qualify/main/demo.mp4)
 
+## Where the criteria come from
+
+Our ideal customer profiles (ICPs) come from [GTM Brain](https://github.com/gtm-week/gtm-brain). The profiles stay private. To use your own ICP with Qualify, include the criteria you want to check in your Codex prompt. The standalone skills also work with a plain-language description.
+
 ## Try it in Codex
 
 Once installed, start a new chat in your project and ask:
