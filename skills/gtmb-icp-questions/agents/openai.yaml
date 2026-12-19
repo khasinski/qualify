@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify: Qualification questions"
+  short_description: "Three yes/no questions from your criteria and search"
+  default_prompt: "Use $gtmb-icp-questions: write the questions for my last search"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify: Find companies from the search criteria"
+  short_description: "Say what you need, search for it on similarcompanies"
+  default_prompt: "Use $gtmb-search-prompt: find companies for us"

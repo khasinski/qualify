@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website answers"
+  short_description: "Save cited answers for each website and question"
+  default_prompt: "Use $gtmb-site-answers to answer my questions for each supplied website and save the results as JSON."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Qualify: Find and qualify companies"
+  short_description: "Find a target number of companies with cited answers"
+  default_prompt: "Use $find-and-qualify-companies to find ten companies that meet our criteria."
+policy:
+  allow_implicit_invocation: true
